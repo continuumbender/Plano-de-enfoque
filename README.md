@@ -1,10 +1,10 @@
 # Plano-de-enfoque
 
-Convolutional Neural Network (CNN) developed with TensorFlow and Keras to identify and select in-focus tracer particles in video recordings through supervised learning.
+Aplicación de una red neuronal a videos para identificar el plano de enfoque de movimientos de partículas
 
-* **Author:** Samuel Rodríguez
-* **Advisor:** Dr. Carlos Echeverría Arjonilla
+* **Autor:** Samuel Rodríguez
+* **Asesor:** Dr. Carlos Echeverría Arjonilla
 
-📄 **[Read the full technical report (Reporte.pdf, in Spanish)](./Reporte.pdf)**
+📄 **[Reporte.pdf](./Reporte.pdf)**
 
 [![Vista previa del reporte](./arquitectura_W-net.png)](./Reporte.pdf)
